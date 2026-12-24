@@ -1,0 +1,16 @@
+{
+    "DESIGN_NAME": "mlp_b6_ranker",
+    "VERILOG_FILES": [
+        "dir::mlp_b6_ranker.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20.0,
+    "FP_CORE_UTIL": 30,
+    "PL_TARGET_DENSITY": 0.35,
+    "RUN_CTS": false,
+    "GRT_ALLOW_CONGESTION": true,
+    "RUN_IRDROP_REPORT": false,
+    "VERILOG_INCLUDE_DIRS": [
+        "dir::."
+    ]
+}
